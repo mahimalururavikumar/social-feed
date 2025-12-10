@@ -1,0 +1,20 @@
+<div class="profile" *ngIf="user; else notFound">
+  <div class="header">
+    <img class="avatar" [src]="user.avatarUrl" [alt]="user.name" />
+    <div>
+      <h2>{{ user.name }}</h2>
+      <p>{{'@' + user.username }}</p>
+    </div>
+  </div>
+
+  <h3>Posts</h3>
+
+  <app-post-card
+    *ngFor="let post of posts"
+    [post]="post">
+  </app-post-card>
+</div>
+
+<ng-template #notFound>
+  <p style="padding:16px;">User not found.</p>
+</ng-template>

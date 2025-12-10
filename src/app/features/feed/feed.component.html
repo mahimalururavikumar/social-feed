@@ -1,0 +1,12 @@
+<div class="feed">
+
+  <app-create-post
+    (postCreated)="onPostCreated($event)">
+  </app-create-post>
+
+  <app-post-card
+    *ngFor="let post of posts"
+    [post]="post"
+    (liked)="onPostLiked($event)">
+  </app-post-card>
+</div>

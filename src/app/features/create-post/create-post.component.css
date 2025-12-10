@@ -1,0 +1,44 @@
+.create-post {
+  max-width: 600px;
+  margin: 0 auto 16px auto;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 60px;
+  resize: vertical;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  padding: 8px;
+  font-family: inherit;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+button {
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+button[disabled] {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.error {
+  font-size: 12px;
+  color: #d32f2f;
+}

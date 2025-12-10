@@ -1,0 +1,16 @@
+<form [formGroup]="postForm" (ngSubmit)="onSubmit()" class="create-post">
+  <textarea
+    formControlName="content"
+    placeholder="What's happening?"
+  ></textarea>
+
+  <div class="footer">
+    <span class="error" *ngIf="postForm.get('content')?.invalid && postForm.get('content')?.touched">
+      Post cannot be empty and must be under 280 characters.
+    </span>
+
+    <button type="submit" [disabled]="postForm.invalid">
+      Post
+    </button>
+  </div>
+</form>

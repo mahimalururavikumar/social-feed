@@ -1,0 +1,23 @@
+<div class="post-card">
+  <div class="post-header">
+    <img class="avatar" [src]="post.author.avatarUrl" [alt]="post.author.name" />
+    <div class="author-info">
+      <div class="name">{{ post.author.name }}</div>
+      <div class="username">{{ '@' + post.author.username }}</div>
+    </div>
+  </div>
+
+  <div class="post-content">
+    {{ post.content }}
+  </div>
+
+  <div class="post-footer">
+    <span class="meta">
+      {{ post.createdAt | date:'medium' }}
+    </span>
+    <span class="stats">
+      <button class="like-btn" (click)="onLikeClick()">❤️</button>
+      {{ post.likesCount }} · 💬 {{ post.commentsCount }}
+    </span>
+  </div>
+</div>
